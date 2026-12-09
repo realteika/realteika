@@ -8,4 +8,4 @@ Fourth-year BSIT student at **Cebu Institute of Technology – University**, loo
 
 **Tech:** Java · Kotlin · TypeScript · Python · SQL · Spring Boot · React · Django · Supabase · ServiceNow · Git
 
-📫 narsicotedbenjaminwork@gmail.com
+📫 narsicotedbenjaminwork@gmail.com · [LinkedIn](https://www.linkedin.com/in/theodore-narsico)
